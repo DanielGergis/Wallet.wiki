@@ -3,4 +3,4 @@ This wallet is a virtual wallet that stores account information and keep track o
 
 # Purpose
 
-This challenge is for an Interview
+This is a technical challenge for an Interview, that I really enjoyed 
