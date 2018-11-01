@@ -1,4 +1,4 @@
-* List<TransactionStatement> getTransactions();
+### * List<TransactionStatement> getTransactions();
 * Map<Integer, Account> getTransactionAccounts();
 * int getWalletID();
 * String getHolderName();
