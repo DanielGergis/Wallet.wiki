@@ -1,1 +1,1 @@
-![UML Diagram](https://ibb.co/fHoAhf)
+[https://ibb.co/fHoAhf](https://ibb.co/fHoAhf)
