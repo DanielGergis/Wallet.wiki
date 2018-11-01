@@ -1,5 +1,5 @@
-### * List<TransactionStatement> getTransactions();
-* Map<Integer, Account> getTransactionAccounts();
+### List<TransactionStatement> getTransactions();
+** Map<Integer, Account> getTransactionAccounts();
 * int getWalletID();
 * String getHolderName();
 * void setHolderName(String holderName);
